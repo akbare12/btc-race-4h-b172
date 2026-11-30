@@ -15,4 +15,4 @@
 
 ## Grade
 
-- Grade-local rev1: (pending)
+- Grade-local rev1: +$11.566507, 23 trades, win rate 9.09%, max DD 0.76%, 0 rejected, fee $2.401114, action_log 32f12fc1...
